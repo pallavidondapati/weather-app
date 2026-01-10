@@ -16,7 +16,7 @@ The app allows users to search for a city and view real-time weather information
 - CSS  
 - JavaScript
 ## demo
-<img src="">
+<img src="https://github.com/pallavidondapati/weather-app/blob/main/Screenshot%202026-01-10%20220310.png">
 
 ## 📌 Deployment
 The application is deployed as a **Static Site** on **Render**.
