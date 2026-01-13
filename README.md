@@ -4,7 +4,7 @@ A simple and responsive **Weather Prediction Web Application** built using **HTM
 The app allows users to search for a city and view real-time weather information in a clean and user-friendly interface.
 
 ## 🚀 Live Demo
-🔗 https://weather-app-1-k1u8.onrender.com
+🔗https://weather-app-2-1j2l.onrender.com
 ## ✨ Features
 - 🌍 Search weather by city name  
 - ☁️ Displays temperature and weather conditions  
